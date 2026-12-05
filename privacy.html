@@ -21,14 +21,17 @@
 YouTube channels. It has no other users and is not offered to the public.</p>
 
 <h2>What Google data it accesses</h2>
-<p>When a channel owner signs in, the app asks Google for two permissions only:</p>
+<p>When a channel owner signs in, the app asks Google for these permissions only:</p>
 <ul>
   <li><strong>YouTube upload</strong> (<code>youtube.upload</code>): to upload videos and set their thumbnails.</li>
-  <li><strong>YouTube read-only</strong> (<code>youtube.readonly</code>): to read the name and ID of the channel it posts
-    to and the status of videos it uploaded.</li>
+  <li><strong>Manage YouTube</strong> (<code>youtube</code>): to read the name and ID of the channel it posts to, check
+    the status of videos it uploaded, and change the scheduled publish time of our own videos.</li>
+  <li><strong>Google Drive, app files only</strong> (<code>drive.file</code>): to keep videos waiting to be posted in a
+    private folder the app creates. This permission only reaches files the app itself created, not the rest of
+    the Drive.</li>
 </ul>
-<p>It does not access email, contacts, files, Google Drive or any other Google data, and it does not ask for
-the user's name or email address.</p>
+<p>It does not access email, contacts or any other Google data, nor any Drive file it did not create, and it does
+not ask for the user's name or email address.</p>
 
 <h2>How the data is used and stored</h2>
 <ul>
